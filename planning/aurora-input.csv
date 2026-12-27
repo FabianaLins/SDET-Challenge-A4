@@ -1,0 +1,8 @@
+id,title,duration,links,project_start,workdays,holidays
+1,Definir identidade visual,3,,2027-03-01,Mon-Fri,2027-03-10
+2,Preparar catálogo de produtos,4,1:FS:1,2027-03-01,Mon-Fri,2027-03-10
+3,Validar fluxo de pagamento,3,1:FS:0,2027-03-01,Mon-Fri,2027-03-10
+4,Escrever guia de atendimento,2,2:SS:1,2027-03-01,Mon-Fri,2027-03-10
+5,Revisar mensagens de erro,2,3:FF:1,2027-03-01,Mon-Fri,2027-03-10
+6,Configurar domínio,1,2:FS:0|5:FS:0,2027-03-01,Mon-Fri,2027-03-10
+7,Organizar fotos da coleção,0,6:FS:0|4:FS:0,2027-03-01,Mon-Fri,2027-03-10

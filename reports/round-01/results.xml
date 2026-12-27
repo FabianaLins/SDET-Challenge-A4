@@ -1,0 +1,332 @@
+<testsuites id="" name="" tests="3" failures="2" skipped="0" errors="0" time="8.313261">
+<testsuite name="qa-02.spec.js" timestamp="2026-12-27T23:36:25.731Z" hostname="" tests="1" failures="1" skipped="0" time="3.371" errors="0">
+<testcase name="QA-02 - Persistência da movimentação de tarefa" classname="qa-02.spec.js" time="3.371">
+<system-out>
+<![CDATA[
+RESPOSTA DO PATCH:
+{
+  status: [33m200[39m,
+  body: {
+    id: [33m3[39m,
+    project: [33m1[39m,
+    title: [32m'Validar fluxo de pagamento'[39m,
+    description: [32m''[39m,
+    status: [32m'doing'[39m,
+    progress: [33m0[39m,
+    owner: [32m'leo'[39m,
+    tag: [32m'Engenharia'[39m,
+    priority: [32m'high'[39m,
+    due: [32m'2027-03-11'[39m,
+    parent: [1mnull[22m,
+    dependsOn: [1mnull[22m,
+    required: [33mtrue[39m,
+    version: [33m2[39m
+  }
+}
+
+GET IMEDIATO:
+{
+  id: [33m3[39m,
+  project: [33m1[39m,
+  due: [32m'2027-03-11'[39m,
+  tag: [32m'Engenharia'[39m,
+  owner: [32m'leo'[39m,
+  title: [32m'Validar fluxo de pagamento'[39m,
+  parent: [1mnull[22m,
+  status: [32m'todo'[39m,
+  version: [33m1[39m,
+  priority: [32m'high'[39m,
+  progress: [33m0[39m,
+  required: [33mtrue[39m,
+  dependsOn: [1mnull[22m,
+  description: [32m''[39m
+}
+
+GET APÓS RELOAD:
+{
+  id: [33m3[39m,
+  project: [33m1[39m,
+  due: [32m'2027-03-11'[39m,
+  tag: [32m'Engenharia'[39m,
+  owner: [32m'leo'[39m,
+  title: [32m'Validar fluxo de pagamento'[39m,
+  parent: [1mnull[22m,
+  status: [32m'todo'[39m,
+  version: [33m1[39m,
+  priority: [32m'high'[39m,
+  progress: [33m0[39m,
+  required: [33mtrue[39m,
+  dependsOn: [1mnull[22m,
+  description: [32m''[39m
+}
+
+[[ATTACHMENT|..\..\test-results\qa-02-QA-02---Persistência-da-movimentação-de-tarefa\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  qa-02.spec.js:6:1 › QA-02 - Persistência da movimentação de tarefa ───────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "doing"
+    Received: "todo"
+
+      82 |   expect(patchResponse.body.status).toBe("doing");
+      83 |
+    > 84 |   expect(immediate.status).toBe("doing");
+         |                            ^
+      85 |   expect(afterReload.status).toBe("doing");
+      86 | });
+      87 |
+        at C:\QA\SDET-Challenge\tests\qa-02.spec.js:84:28
+
+    Error Context: ..\test-results\qa-02-QA-02---Persistência-da-movimentação-de-tarefa\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="qa-04.spec.js" timestamp="2026-12-27T23:36:25.731Z" hostname="" tests="1" failures="1" skipped="0" time="0.129" errors="0">
+<testcase name="QA-04 - Validar indicadores do projeto" classname="qa-04.spec.js" time="0.129">
+<system-out>
+<![CDATA[
+TAREFAS CONSIDERADAS:
+[
+  {
+    id: [33m1[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-07'[39m,
+    tag: [32m'Design'[39m,
+    owner: [32m'ana'[39m,
+    title: [32m'Definir identidade visual'[39m,
+    parent: [1mnull[22m,
+    status: [32m'done'[39m,
+    version: [33m1[39m,
+    priority: [32m'high'[39m,
+    progress: [33m100[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  },
+  {
+    id: [33m2[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-09'[39m,
+    tag: [32m'Produto'[39m,
+    owner: [32m'bia'[39m,
+    title: [32m'Preparar catálogo de produtos'[39m,
+    parent: [1mnull[22m,
+    status: [32m'doing'[39m,
+    version: [33m1[39m,
+    priority: [32m'high'[39m,
+    progress: [33m60[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  },
+  {
+    id: [33m3[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-11'[39m,
+    tag: [32m'Engenharia'[39m,
+    owner: [32m'leo'[39m,
+    title: [32m'Validar fluxo de pagamento'[39m,
+    parent: [1mnull[22m,
+    status: [32m'todo'[39m,
+    version: [33m1[39m,
+    priority: [32m'high'[39m,
+    progress: [33m0[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  },
+  {
+    id: [33m4[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-13'[39m,
+    tag: [32m'Conteúdo'[39m,
+    owner: [32m'bia'[39m,
+    title: [32m'Escrever guia de atendimento'[39m,
+    parent: [1mnull[22m,
+    status: [32m'todo'[39m,
+    version: [33m1[39m,
+    priority: [32m'medium'[39m,
+    progress: [33m0[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  },
+  {
+    id: [33m5[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-15'[39m,
+    tag: [32m'Design'[39m,
+    owner: [32m'ana'[39m,
+    title: [32m'Revisar mensagens de erro'[39m,
+    parent: [1mnull[22m,
+    status: [32m'doing'[39m,
+    version: [33m1[39m,
+    priority: [32m'medium'[39m,
+    progress: [33m30[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  },
+  {
+    id: [33m6[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-17'[39m,
+    tag: [32m'Engenharia'[39m,
+    owner: [32m'leo'[39m,
+    title: [32m'Configurar domínio'[39m,
+    parent: [1mnull[22m,
+    status: [32m'done'[39m,
+    version: [33m1[39m,
+    priority: [32m'medium'[39m,
+    progress: [33m100[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  },
+  {
+    id: [33m7[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-19'[39m,
+    tag: [32m'Conteúdo'[39m,
+    owner: [32m'ana'[39m,
+    title: [32m'Organizar fotos da coleção'[39m,
+    parent: [1mnull[22m,
+    status: [32m'todo'[39m,
+    version: [33m1[39m,
+    priority: [32m'low'[39m,
+    progress: [33m0[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  },
+  {
+    id: [33m8[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-21'[39m,
+    tag: [32m'Produto'[39m,
+    owner: [32m'bia'[39m,
+    title: [32m'Mapear integrações'[39m,
+    parent: [1mnull[22m,
+    status: [32m'done'[39m,
+    version: [33m1[39m,
+    priority: [32m'low'[39m,
+    progress: [33m100[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  }
+]
+
+TAREFAS EXCLUÍDAS:
+[
+  {
+    id: [33m9[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-23'[39m,
+    tag: [32m'Produto'[39m,
+    owner: [32m'bia'[39m,
+    title: [32m'Fotografar embalagens'[39m,
+    parent: [33m2[39m,
+    status: [32m'done'[39m,
+    version: [33m1[39m,
+    priority: [32m'medium'[39m,
+    progress: [33m100[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  },
+  {
+    id: [33m10[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-25'[39m,
+    tag: [32m'Produto'[39m,
+    owner: [32m'bia'[39m,
+    title: [32m'Conferir variações e preços'[39m,
+    parent: [33m2[39m,
+    status: [32m'todo'[39m,
+    version: [33m1[39m,
+    priority: [32m'high'[39m,
+    progress: [33m0[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  },
+  {
+    id: [33m11[39m,
+    project: [33m1[39m,
+    due: [32m'2027-03-27'[39m,
+    tag: [32m'Produto'[39m,
+    owner: [32m'leo'[39m,
+    title: [32m'Imprimir catálogo'[39m,
+    parent: [1mnull[22m,
+    status: [32m'cancelled'[39m,
+    version: [33m1[39m,
+    priority: [32m'low'[39m,
+    progress: [33m0[39m,
+    required: [33mtrue[39m,
+    dependsOn: [1mnull[22m,
+    description: [32m''[39m
+  }
+]
+
+RESULTADO DO CÁLCULO:
+Total esperado: [33m8[39m
+Concluídas esperadas: [33m3[39m
+Progresso esperado: [33m49[39m
+Resumo informado pela API: { total: [33m9[39m, done: [33m3[39m, progress: [33m43[39m }
+
+[[ATTACHMENT|..\..\test-results\qa-04-QA-04---Validar-indicadores-do-projeto\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  qa-04.spec.js:6:1 › QA-04 - Validar indicadores do projeto ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 8
+    Received: 9
+
+      56 |   // Soft assertions: avaliam os três indicadores,
+      57 |   // mesmo que algum deles apresente divergência.
+    > 58 |   expect.soft(data.summary.total).toBe(eligibleTasks.length);
+         |                                   ^
+      59 |   expect.soft(data.summary.done).toBe(calculatedDone);
+      60 |   expect.soft(data.summary.progress).toBe(calculatedProgress);
+      61 | });
+        at C:\QA\SDET-Challenge\tests\qa-04.spec.js:58:35
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 49
+    Received: 43
+
+      58 |   expect.soft(data.summary.total).toBe(eligibleTasks.length);
+      59 |   expect.soft(data.summary.done).toBe(calculatedDone);
+    > 60 |   expect.soft(data.summary.progress).toBe(calculatedProgress);
+         |                                      ^
+      61 | });
+      62 |
+        at C:\QA\SDET-Challenge\tests\qa-04.spec.js:60:38
+
+    Error Context: ..\test-results\qa-04-QA-04---Validar-indicadores-do-projeto\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="qa-10.spec.js" timestamp="2026-12-27T23:36:25.731Z" hostname="" tests="1" failures="0" skipped="0" time="0.126" errors="0">
+<testcase name="QA-10 - Recalculo do cronograma de Orbita" classname="qa-10.spec.js" time="0.126">
+<system-out>
+<![CDATA[QA-10: previsoes confirmadas.
+Marco original: 2027-03-15
+Marco simulado: 2027-03-15
+Folga original: [33m3[39m
+Folga simulada: [33m0[39m
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
