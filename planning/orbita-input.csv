@@ -1,0 +1,5 @@
+id,title,duration,links,project_start,workdays,holidays
+1,Preparar terreno,7,,2027-03-01,Mon-Fri,2027-03-10
+2,Instalar equipamentos,2,1:FS:0,2027-03-01,Mon-Fri,2027-03-10
+3,Treinar equipe,6,,2027-03-01,Mon-Fri,2027-03-10
+4,Inauguração,0,2:FS:0|3:FS:0,2027-03-01,Mon-Fri,2027-03-10
