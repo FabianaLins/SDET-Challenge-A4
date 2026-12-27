@@ -1,0 +1,10 @@
+*.tar
+*.zip
+*.pdf
+.env
+node_modules/
+playwright-report/
+test-results/
+.auth/
+storageState*.json
+*.log
